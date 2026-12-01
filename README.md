@@ -10,6 +10,8 @@ Annual US data from 1872 to 2025 and a small Python script that reproduce the nu
 
 Backtested results are hypothetical. Educational research, not investment advice.
 
+The dataset is archived on Zenodo: [doi.org/10.5281/zenodo.24711863](https://doi.org/10.5281/zenodo.24711863) (this DOI always points to the latest version).
+
 ## Correction, 23 November 2026
 
 The US stock return for 1970 was wrong in the first version of this file: +11.59% instead of **+3.99%**. The value had been built from index data that began at the end of January 1970, so it left out that January (the index fell 7.4% in the month). With the corrected value, 121 of 125 retirements lasted 30 years at 4% (before: 124), and the highest rate that survived every 30-year start with 60% stocks is 3.8% (before: 3.9%). All figures and the sample output below use the corrected data.
@@ -60,8 +62,12 @@ Safe maximum withdrawal rate by mix and horizon (survived every start since 1872
 - [White Paper No. 1: When bonds stop hedging](https://www.investwealth.com/when-bonds-stop-hedging) — 150 years of the stock–bond correlation
 - [Free Research Terminal](https://www.investwealth.com/register) — 30 markets, drawdowns, correlations, Hedge Health
 
+## How to cite
+
+Hamann, H. (2026). *US stock, bond and inflation annual returns 1872–2025 (InvestWealth)* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24711863
+
 ## Licence
 
-Code: MIT (see `LICENSE`). Data: derived from the public Shiller and FRED series, free to use with attribution.
+Code: MIT (see `LICENSE`). Data: derived from the public Shiller and FRED series, free to use with attribution. The Zenodo record of the data is published under CC BY 4.0.
 
 InvestWealth.com · Dr.-Ing. Harry Hamann · Educational research, not investment advice. Past returns do not guarantee future results. Backtested results are hypothetical.
